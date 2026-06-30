@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5c0013/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0013/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上太清天童護命妙經
+  date: '2015-08-29 00:16:41.755745'
+  source:
+    repository: kanripo
+    path: KR5c0013
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0013_000-ZTDZ.yaml, hash: 'sha256:7dcf7f33511a215e9de894494c654dc2e0b7cbaeb30ef52f1ad2844a5080c413'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0013_000-ZTDZ.markers.yaml, hash: 'sha256:2d7919a42ef89e3db77bd9782919aa4d744c889d24c4fe06c431691b1167d58f'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0013_SJB_000-110369b
+    span:
+    - body
+    - 0
+    - 1333
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:712be726d28d701dc7e3ac5a627980d0fdc6bf7517389679ad8fd6acf1cb93ed
